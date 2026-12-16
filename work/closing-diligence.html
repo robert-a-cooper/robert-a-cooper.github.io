@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opportunity Closing Diligence · Robert Cooper</title>
+<meta name="claude:search" content="A case study page from a personal portfolio site: Opportunity Closing Diligence. It covers the problem, strategy, solution and outcome of a revenue operations project, with key figures and a flow diagram. Clean white editorial layout with serif headlines and a red accent.">
+<meta name="description" content="Capturing why revenue leaves, at the moment of close">
+<meta property="og:title" content="Opportunity Closing Diligence · Robert Cooper">
+<meta property="og:description" content="Capturing why revenue leaves, at the moment of close">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="tab" href="../index.html" aria-label="Home">RC</a>
+<a class="name" href="../index.html">Robert Cooper</a>
+<nav class="nav" aria-label="Main"><a href="../index.html#work">Work</a><a href="../index.html#background">Background</a><a href="../index.html#tools">Tools</a><a href="../index.html#contact">Contact</a><a href="../resume.pdf">Résumé</a></nav>
+</div></header>
+<style>
+.hd{padding:56px 0 40px}.hd .back{font-size:15px}.hd h1{font-size:clamp(34px,5vw,52px);margin:18px 0 14px}.hd .deck{font:400 clamp(19px,2.2vw,23px)/1.4 var(--serif);color:var(--slate);max-width:760px;margin-bottom:32px}
+.body{display:grid;gap:48px;padding:48px 0 72px}.body section{max-width:720px}.body h2{font-size:28px;margin-bottom:12px;padding-top:14px;border-top:3px solid var(--red);display:inline-block}
+.pn{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--rule);padding:28px 0 56px;font-size:15px}.pn a{max-width:46%}
+</style>
+<main>
+<div class="wrap hd">
+<a class="back" href="../index.html#work">← All case studies</a>
+<h1>Opportunity Closing Diligence</h1>
+<p class="deck">Capturing why revenue leaves, at the moment of close</p>
+<div class="figs"><div class="fig"><b>$3.35M</b><span>churned buildings surfaced in year one</span></div><div class="fig"><b>1st</b><span>churn taxonomy in company history</span></div><div class="fig"><b>Every close</b><span>since launch captures the data</span></div></div>
+</div>
+<div class="wrap"><div class="flow"><div class="lbl">The closing wizard</div><div class="node"><b>Rep clicks Close</b>The only way to close a deal</div><span class="arr" aria-hidden="true"></span><div class="node"><b>Wizard reads the deal</b>Type and outcome</div><span class="arr" aria-hidden="true"></span><div class="node"><b>Asks only what applies</b>Closing reasons, competitors, assets</div><span class="arr" aria-hidden="true"></span><div class="node end"><b>Churn record</b>Attached to the Building</div></div></div>
+<div class="wrap body">
+<section><h2>The problem</h2><p>When opportunities were closed, won or lost, they often lacked context: closing reasons, competitor mentions, or the assets involved, especially when a client churned. Depending on the scenario, closing an opportunity could require a complex combination of inputs that simple validation rules, required fields or picklist dependencies couldn&#x27;t handle.</p></section>
+<section><h2>The strategy</h2><p>For more than a decade, VTS had wanted to know the difference between buildings sold to another landlord and buildings removed from our platform while staying in the landlord&#x27;s portfolio. That building-level churn detail had never been captured. The closing reasons had also stopped working: the same list was used for wins and losses across renewals, new business, cross-sells and adjustments. Discovery with sales leadership, operations leaders and renewal managers showed that renewal managers were already hearing much of this from clients, but had no structured way to record it. I worked with stakeholders across the business to define a new set of closing reasons and documented exactly what the rep needed to provide at close. I decided to guide reps through that data collection with a series of prompts at the moment of close, when the person who has the information can pass it on to the rest of the business.</p></section>
+<section><h2>The solution</h2><p>It had to be built in Salesforce, where the rest of opportunity management happened. A set of new fields with requirements and validation rules couldn&#x27;t handle the dependencies, so I built a screen flow: complex enough to handle every combination, and simple for the rep to step through. My discovery documentation served as the blueprint. I configured the flow in a sandbox, then had our operations analyst test it to confirm deal desk requirements were still met and the process felt natural. A renewal manager then tested it against the scenarios they see most often. I revised it from their feedback, tested again and deployed. Paired with a simple validation rule, the closing wizard, launched from a button on the opportunity, became the only way to close a deal, which made adoption automatic.</p></section>
+<section><h2>The outcome</h2><p>The closing wizard gave VTS the first churn taxonomy in company history. Every churned building now carries a churn record on the Building object, including whether it was sold to another landlord or removed from our platform while staying in the client&#x27;s portfolio. In the first year, that surfaced $3.35M in churned buildings that the business previously had no visibility into. Because the wizard is the only way to close an opportunity, every close since launch has captured this data, and closing reasons are now specific to the type of deal and its outcome rather than one shared list.</p></section>
+</div>
+<nav class="wrap pn" aria-label="Case studies"><a href="opportunity-pursuit.html">← Opportunity Pursuit Process</a><a href="inbound-lead-qualification.html" style="text-align:right">SDR Inbound Lead Qualification Engine →</a></nav>
+</main>
+<footer class="foot"><div class="wrap"><span>Robert Cooper · Atlanta, GA</span><span><a href="mailto:robert.a.cooper@gmail.com">robert.a.cooper@gmail.com</a> · <a href="https://www.linkedin.com/in/robertcooper4">LinkedIn</a> · <a href="../resume.pdf">Résumé</a></span></div></footer>
+</body>
+</html>
